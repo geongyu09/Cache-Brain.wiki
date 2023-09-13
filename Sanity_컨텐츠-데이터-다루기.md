@@ -41,7 +41,8 @@ sanity는 content lake라는 클라우드상에 존재하는 데이터 보관소
 
 로그인 후 프로젝트를 만들어 준다. 이후 적당히 설문 참여해주고.. 진행하면 다운로드 받을 수 있는 명령어를 준다.
 
-![Untitled](Sanity_%E1%84%8F%E1%85%A5%E1%86%AB%E1%84%90%E1%85%A6%E1%86%AB%E1%84%8E%E1%85%B3%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%20%E1%84%83%E1%85%A1%E1%84%85%E1%85%AE%E1%84%80%E1%85%B5%20af078eeaa954464c85b8836b9574270c/Untitled.png)
+![Untitled](https://github.com/geongyu09/Cache-Brain/assets/67491015/172eb11b-c216-4a47-bf30-d88eaee93f98)
+
 
 이후 설치해주면 된다.
 
@@ -70,15 +71,17 @@ cachebrain
 
 sanity를 동작시킨다면 아래와 같이 독립된 구조를 가지게 될 것이다. 
 
-![Untitled](Sanity_%E1%84%8F%E1%85%A5%E1%86%AB%E1%84%90%E1%85%A6%E1%86%AB%E1%84%8E%E1%85%B3%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%20%E1%84%83%E1%85%A1%E1%84%85%E1%85%AE%E1%84%80%E1%85%B5%20af078eeaa954464c85b8836b9574270c/Untitled%201.png)
+<img width="738" alt="Untitled 1" src="https://github.com/geongyu09/Cache-Brain/assets/67491015/7aa9af08-2804-4983-a10b-74dfdf99a8bc">
+
 
 여기서 sanity에 접근하는 방식은 정말 다양하다. sanity는 독립되어있기 때문에 sanity에서 제공하는 다양한 api를 사용하기만 하면 어디에 있든 접근이 가능하다. 즉 client상에서도 직접적으로 데이터에 접근이 가능하다.
 
-![Untitled](Sanity_%E1%84%8F%E1%85%A5%E1%86%AB%E1%84%90%E1%85%A6%E1%86%AB%E1%84%8E%E1%85%B3%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%20%E1%84%83%E1%85%A1%E1%84%85%E1%85%AE%E1%84%80%E1%85%B5%20af078eeaa954464c85b8836b9574270c/Untitled%202.png)
+<img width="705" alt="Untitled 2" src="https://github.com/geongyu09/Cache-Brain/assets/67491015/a5d6acdc-c29f-4221-b3d7-e81dc28326f1">
 
 하지만 이렇게 되면 서버의 존재에 대해 의문이 생기게 된다. 서버는 앞단에서 들어온 요청을 적절한 프로세싱을 통해 반응해주는 일을 한다. 즉 앞단에서 필요한 일들에 대한 요청을 받고 이에 대해 뒷단에서 처리를 하고 이를 반환하여주므로, 서버를 문지기라고 말해도 될 것이다. 즉 클라이언트상에서 정보를 받아오는 등의 뒷단의 처리가 필요할 때에는 꼭 서버를 통해서 처리를 해야 한다.
 
-![Untitled](Sanity_%E1%84%8F%E1%85%A5%E1%86%AB%E1%84%90%E1%85%A6%E1%86%AB%E1%84%8E%E1%85%B3%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%20%E1%84%83%E1%85%A1%E1%84%85%E1%85%AE%E1%84%80%E1%85%B5%20af078eeaa954464c85b8836b9574270c/Untitled%203.png)
+<img width="581" alt="Untitled 3" src="https://github.com/geongyu09/Cache-Brain/assets/67491015/0c3f3a7f-aacb-46b8-a9f8-a6b63b600f48">
+
 
 ---
 
@@ -227,7 +230,7 @@ field의 type별로 필요한 프로퍼티가 다르므로 [reference페이지](
 
 3개의 문서를 구성하였다. 
 
-![Untitled](Sanity_%E1%84%8F%E1%85%A5%E1%86%AB%E1%84%90%E1%85%A6%E1%86%AB%E1%84%8E%E1%85%B3%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%20%E1%84%83%E1%85%A1%E1%84%85%E1%85%AE%E1%84%80%E1%85%B5%20af078eeaa954464c85b8836b9574270c/Untitled%204.png)
+![Untitled 4](https://github.com/geongyu09/Cache-Brain/assets/67491015/1777c68c-a7d5-4ca8-8838-8edc92f8d977)
 
 - user
 
