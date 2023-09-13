@@ -16,11 +16,13 @@
 
 NextAuth는 기본적으로 서버와 클라이언트단에서 모두 세션정보를 가지고 올 수 있는 솔루션을 제공하고있다. 다만 클라이언트단에서 직접적으로 세션정보를 가지고 오기보단 서버를 통해서 가지고 오는 것이 더욱 바람직하지 않을까 라는 생각을 하게 되었다. 아래의 그림과 같이 말이다. 
 
-![Untitled](NextAuth_%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%8B%E1%85%B5%E1%86%AB%20%E1%84%80%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%20fd1c5149073b44248f614c83c3248adf/Untitled.png)
+<img width="648" alt="Untitled" src="https://github.com/geongyu09/Cache-Brain/assets/67491015/60570026-a0e6-4653-b67a-2616d56b7d59">
+
 
  하지만 공식문서에서도 이에 관하여 서버와 클라이언트단의 역할을 나누지 않는 모습을 보였다. 그래서 session 정보를 가져오는 코드의 구조를 짤 때 서버를 통해서만 가져오지 않도록 하였다. 이로 인하여 조금 더 서버와 클라이언트 컴포넌트의 분리에 집중할 수 있었다.
 
-![Untitled](NextAuth_%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%8B%E1%85%B5%E1%86%AB%20%E1%84%80%E1%85%B5%E1%84%82%E1%85%B3%E1%86%BC%20fd1c5149073b44248f614c83c3248adf/Untitled%201.png)
+<img width="818" alt="Untitled 1" src="https://github.com/geongyu09/Cache-Brain/assets/67491015/4df0d576-c534-4a86-8cff-ada711c3ba28">
+
 
 # 초기설정
 
